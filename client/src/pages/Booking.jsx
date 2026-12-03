@@ -565,7 +565,7 @@ const Booking = () => {
                     <span>Call</span>
                   </a>
                   <a
-                    href="https://wa.me/919820454487"
+                    href="https://wa.me/15551445098?text=Hi%2C%20I%20need%20AC%20service"
                     target="_blank"
                     rel="noreferrer"
                     className="btn btn-secondary btn-lg"
